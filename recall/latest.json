@@ -1,9 +1,9 @@
 {
-  "version": "2.23.0",
-  "version_code": 45,
-  "payload_url": "https://github.com/Catania360/kip-releases/releases/download/recall-v2.23.0-45/RECALL-2.23.0-45.krb",
-  "sha256": "eafa0ba825d94172c85436790566a9546098c48aa8e28592f3d094729cfcabe1",
-  "sealed_sha256": "f2f92156f6802f9655c3cd15cc6ac1497a03321189e5532811292e0e2ba9e49a",
-  "size": 10849645,
-  "published": "2026-12-01T01:18:24.859Z"
+  "version": "2.24.0",
+  "version_code": 46,
+  "payload_url": "https://github.com/Catania360/kip-releases/releases/download/recall-v2.24.0-46/RECALL-2.24.0-46.krb",
+  "sha256": "1cc6b58f56829972e27fc59f8efb7d1f1fc144dbb9c466b4f1136d272af723a9",
+  "sealed_sha256": "6bc15a50d55fa8d678aba0eb777a72afd0e2203b0e326186cae740f1685f459c",
+  "size": 11058666,
+  "published": "2026-12-31T10:43:29.228Z"
 }
